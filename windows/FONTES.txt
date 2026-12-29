@@ -1,0 +1,26 @@
+Fontes usadas na libmpv-2.dll do V-Player
+
+mpv         https://github.com/mpv-player/mpv  b7b815eabe3beb235afb02a209cd080a5053eca3
+ffmpeg      https://github.com/FFmpeg/FFmpeg  e14354e603f0f34530b8d0445eba75e63dce7dfc
+libplacebo  https://github.com/haasn/libplacebo  aaafef9d3f42daadb89511a04a83f6355443abae
+fribidi     https://github.com/fribidi/fribidi  15393e4937aa95bcf865d92143735746aeb654fa
+freetype    https://github.com/freetype/freetype  7f8530a61d4619cccd20009ad41bcd578703d71f
+harfbuzz    https://github.com/harfbuzz/harfbuzz  4b7ada9ad8ae556e708a8f8c41dc24060da092f9
+libass      https://github.com/libass/libass  09cf8a213e6e758f65948e6376bde7a1019a0451
+win-iconv   https://github.com/win-iconv/win-iconv  70a279dcfe6318bbe63e019e33b3230b55c19762
+zlib-ng     https://github.com/zlib-ng/zlib-ng  12731092979c6d07f42da27da673a9f6c7b13586
+dav1d       https://github.com/videolan/dav1d  5d6387559f488f5f5216b8d057a917979c768e2b
+lcms2       https://github.com/mm2/Little-CMS  2083d97c885ee844bb4a3376fd916a3ffffd10b2
+amf         https://github.com/GPUOpen-LibrariesAndSDKs/AMF  57ee0cfb0e1a08d9041f77435653794c1b012be0
+nvh         https://github.com/FFmpeg/nv-codec-headers  f2053071ea93137255b6dcf42e9b4c9e0965a44e
+libvpl      https://github.com/intel/libvpl  614c133fb0996eb3058af8ad297cbe7c8db01b31
+vkh         https://github.com/KhronosGroup/Vulkan-Headers  b32b336a4e540ca06c830c48deee337b6f5bca20
+vkl         https://github.com/KhronosGroup/Vulkan-Loader  b56f13ff99988510f25a1a902ad24b78baee49cf
+spvc        https://github.com/KhronosGroup/SPIRV-Cross  41c2648c7d1d45b9c97922af2f6ad75e26802c29
+shaderc     https://github.com/google/shaderc  3a6c74a0bd91523d55f9b7a134a5e87a353743c1
+jpeg        https://github.com/libjpeg-turbo/libjpeg-turbo  af9c1c268520a29adf98cad5138dafe612b3d318
+curl        https://github.com/curl/curl  3163ec065643ba20709f190111f42c3e1fe95273
+vs          https://github.com/vapoursynth/vapoursynth  5534fe0e6c095da8d67b5ec6c7448f334d00bccf
+uchardet    0.0.8 (Ubuntu 24.04, uchardet_0.0.8.orig.tar.xz)
+x86_64-w64-mingw32-gcc-posix (GCC) 13-posix
+glslang, SPIRV-Tools e SPIRV-Headers: versoes fixadas em shaderc/DEPS; copias em shaderc/third_party
